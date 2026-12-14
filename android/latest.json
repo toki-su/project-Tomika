@@ -1,0 +1,14 @@
+{
+  "version": "5.8.1",
+  "version_code": 500800100,
+  "url": "https://github.com/toki-su/project-Tomika/releases/download/android-v5.8.1/Project-5.8.1.apk",
+  "sha256": "b81bd17602789623f9666b226c38f1ca6725db0925d691556aa16950268899ce",
+  "size": 16246870,
+  "notes": [
+    "Приложение теперь называется Project Tomika",
+    "Обновления теперь приходят из GitHub сразу после сборки — без ручной публикации",
+    "Новый источник видео в плеере — AnimeVost (до 720p): тайтлы, которых нет на AniLiberty"
+  ],
+  "min_version_code": 0,
+  "published_at": "2026-12-14T13:23:55.089Z"
+}
