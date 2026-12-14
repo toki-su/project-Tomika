@@ -1,14 +1,15 @@
 {
-  "version": "5.8.1",
-  "version_code": 500800100,
-  "url": "https://github.com/toki-su/project-Tomika/releases/download/android-v5.8.1/Project-5.8.1.apk",
-  "sha256": "b81bd17602789623f9666b226c38f1ca6725db0925d691556aa16950268899ce",
-  "size": 16246870,
+  "version": "5.8.2",
+  "version_code": 500800200,
+  "url": "https://github.com/toki-su/project-Tomika/releases/download/android-v5.8.2/Project-5.8.2.apk",
+  "sha256": "b10e981e7f8d5f1bcd3302ce260d2b5bbd48ea122d0bf1ff96c589717cf4a4c7",
+  "size": 16247018,
   "notes": [
-    "Приложение теперь называется Project Tomika",
-    "Обновления теперь приходят из GitHub сразу после сборки — без ручной публикации",
-    "Новый источник видео в плеере — AnimeVost (до 720p): тайтлы, которых нет на AniLiberty"
+    "Серии AnimeVost теперь можно скачивать в «Загрузки»",
+    "Плеер больше не зависает на бесконечной загрузке, если поток недоступен — показывает ошибку и предлагает другой перевод",
+    "Серии с одинаковым номером в AnimeVost больше не путаются",
+    "Загрузки меньше нагружают телефон во время скачивания"
   ],
   "min_version_code": 0,
-  "published_at": "2026-12-14T13:23:55.089Z"
+  "published_at": "2026-12-14T13:46:13.488Z"
 }
